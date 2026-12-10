@@ -114,10 +114,12 @@ alerts - Charts for visualizing expenses - Editing existing expense
 records - A graphical user interface - Exporting reports to formats such
 as PDF or Excel
 
-## Author
+## Team
 
 **Krishna Rajdeep**
-
+**Suryansh Raguvanshi**
+**Sampurna Kumar**
+**Yash parashar**
 ------------------------------------------------------------------------
 
 If you find this project useful, feel free to ⭐ the repository.
