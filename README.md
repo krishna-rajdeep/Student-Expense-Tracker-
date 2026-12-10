@@ -116,8 +116,7 @@ as PDF or Excel
 
 ## Team
 
-- Krishna
-- Rajdeep
+- Krishna Rajdeep
 - Suryansh Raghuvanshi
 - Sampurna Kumar
 - Yash Parashar
