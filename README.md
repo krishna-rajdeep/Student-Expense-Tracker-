@@ -116,10 +116,12 @@ as PDF or Excel
 
 ## Team
 
-**Krishna Rajdeep**
-**Suryansh Raguvanshi**
-**Sampurna Kumar**
-**Yash parashar**
+- Krishna
+- Rajdeep
+- Suryansh Raghuvanshi
+- Sampurna Kumar
+- Yash Parashar
+
 ------------------------------------------------------------------------
 
 If you find this project useful, feel free to ⭐ the repository.
